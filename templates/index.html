@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Click Vote DApp</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.2/dist/ethers.umd.min.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="page">
+        <section class="card">
+            <div class="badge">Sepolia Ethereum DApp</div>
+
+            <h1>One Click Vote</h1>
+            <p class="subtitle">Should we approve this proposal?</p>
+
+            <button id="connectBtn" class="connect-btn">Connect MetaMask</button>
+
+            <div id="walletBox" class="wallet-box hidden">
+                <span class="label">Connected Wallet</span>
+                <span id="walletAddress" class="wallet-address"></span>
+            </div>
+
+            <div class="vote-panel">
+                <button id="yesBtn" class="vote-btn yes-btn">YES</button>
+                <button id="noBtn" class="vote-btn no-btn">NO</button>
+            </div>
+
+            <div class="result-card">
+                <h2>Current Result</h2>
+
+                <div class="result-row">
+                    <span>Vote Status</span>
+                    <strong id="voteStatus">Not loaded</strong>
+                </div>
+
+                <div class="result-row">
+                    <span>Final Vote</span>
+                    <strong id="voteResult">-</strong>
+                </div>
+
+                <div class="result-row">
+                    <span>Voter</span>
+                    <strong id="voterAddress">-</strong>
+                </div>
+            </div>
+
+            <p id="statusMessage" class="status-message"></p>
+
+            <div class="note">
+                <strong>Note:</strong> This contract allows only one total vote. After YES or NO is clicked once, voting is closed.
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
