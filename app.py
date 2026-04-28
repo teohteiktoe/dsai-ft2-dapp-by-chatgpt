@@ -3,7 +3,7 @@ from flask import Flask, render_template, jsonify
 app = Flask(__name__)
 
 # Replace this with your deployed Sepolia contract address from Remix
-CONTRACT_ADDRESS = "PASTE_YOUR_SEPOLIA_CONTRACT_ADDRESS_HERE"
+CONTRACT_ADDRESS = "0xfc7f0d9921ca0f043d28a9c9c6eb5191edc5a67f"
 
 CONTRACT_ABI = [
     {

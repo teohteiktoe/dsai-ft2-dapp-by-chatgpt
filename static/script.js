@@ -26,7 +26,7 @@ async function loadConfig() {
     contractAddress = config.contractAddress;
     contractABI = config.contractABI;
 
-    if (contractAddress.includes("PASTE_YOUR")) {
+    if (contractAddress.includes("0xfc7f0d9921ca0f043d28a9c9c6eb5191edc5a67f")) {
         statusMessage.innerText = "Please paste your Sepolia contract address in app.py.";
     }
 }
